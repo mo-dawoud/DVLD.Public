@@ -5,6 +5,10 @@ VisualStudioVersion = 17.14.37328.6 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DVLD", "DVLD.csproj", "{01595E1D-2666-4B17-ADB0-4D44C505EF5C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DVLD_Business", "..\DVLD_Business\DVLD_Business.csproj", "{83653FFC-9E54-498B-AA64-053DD6C8F0E5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DVLD_DataAccess", "..\DVLD_DataAccess\DVLD_DataAccess.csproj", "{84583A2F-6A04-4C2D-874C-AFB385F717D5}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +19,14 @@ Global
 		{01595E1D-2666-4B17-ADB0-4D44C505EF5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{01595E1D-2666-4B17-ADB0-4D44C505EF5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{01595E1D-2666-4B17-ADB0-4D44C505EF5C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{83653FFC-9E54-498B-AA64-053DD6C8F0E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83653FFC-9E54-498B-AA64-053DD6C8F0E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83653FFC-9E54-498B-AA64-053DD6C8F0E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83653FFC-9E54-498B-AA64-053DD6C8F0E5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{84583A2F-6A04-4C2D-874C-AFB385F717D5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84583A2F-6A04-4C2D-874C-AFB385F717D5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84583A2F-6A04-4C2D-874C-AFB385F717D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{84583A2F-6A04-4C2D-874C-AFB385F717D5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
